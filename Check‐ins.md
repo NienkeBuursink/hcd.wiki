@@ -1,2 +1,2 @@
 # 30-03-26
-Help
+Vandaag was de kick-off van het vak. Ik heb voor de opdracht Berend als persoon waarvoor ik moet ontwerpen. Hij is blind en gebruikt de screenreader op websites. Ik begon vandaag met het formuleren van een paar vragen voor de test die we morgen gaan houden. Ik was vooral erg benieuwd naar de manier waarop de screenreader wordt gebruikt door Berend. Ook heb ik een klein startje gemaakt aan de HTML voor de site, met semantische HTML in gedachten voor de screenreader.
