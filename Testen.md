@@ -8,6 +8,7 @@ Ik ga een paar vragen stellen die mij interessant lijken voor dit project. Zo we
 * Zijn er dingen waar u vaak tegenaan loopt bij het sturen van chats?
 * Hoe lang zijn de spraakberichten die u meestal ontvangt?
 * In welke situaties gebruikt u het vaakst spraakberichten? (werk, privé, onderweg) Waarom?
+* Zijn er ook mensen naar wie u geen spraakberichten stuurt, maar andere typen berichten? Wat voor soort berichten zijn dat dan?
 * Hoe zou u willen navigeren door een spraakbericht? (per onderwerp, per zin, per vraag)
 
 ## De test
