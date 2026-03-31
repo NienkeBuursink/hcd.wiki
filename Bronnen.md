@@ -1,2 +1,5 @@
+DigitalZebra. (n.d.). Remove all child elements of a DOM node in JavaScript. Stack Overflow. https://stackoverflow.com/questions/3955229/remove-all-child-elements-of-a-dom-node-in-javascript
+
+
 Using the MediaStream Recording API - Web APIs | MDN. (2025, August 12). https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API/Using_the_MediaStream_Recording_API
 
