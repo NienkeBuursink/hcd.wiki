@@ -12,3 +12,4 @@ Ik ga een paar vragen stellen die mij interessant lijken voor dit project. Zo we
 * Hoe zou u willen navigeren door een spraakbericht? (per onderwerp, per zin, per vraag)
 
 ## De test
+Dubbele letters klinken slecht op screenreader. Datum helemaal uitschrijven, anders zijn het gewoon cijfers die random worden opgenoemd. Datum bij berichtje in, anders is het twee keer zoveel content om doorheen te moeten tabben met de screenreader. Start en stop opname als dezelfde knop. Feedback niet alleen visueel, doe iets van een geluidje als je bent begonnen met opnemen. Sneltoetsen bij audio zo minimalistisch mogelijk. verwijder alle spraakopnames knop. Per spraakopname deeltje, een header die omschrijft wat er is gezegd. Misschien een start pagina waar je eerst een contact selecteert, anders is het heel onverwachts om opeens 'chat met Nienke' te horen.
