@@ -1,6 +1,9 @@
 DigitalZebra. (n.d.). Remove all child elements of a DOM node in JavaScript. Stack Overflow. https://stackoverflow.com/questions/3955229/remove-all-child-elements-of-a-dom-node-in-javascript
 
 
+Ducc. (n.d.). How to make appendchild method on top of elements. Stack Overflow. https://stackoverflow.com/questions/73543474/how-to-make-appendchild-method-on-top-of-elements
+
+
 GeeksforGeeks. (2025, July 12). How to check if an element has any children in JavaScript ? GeeksforGeeks. https://www.geeksforgeeks.org/javascript/how-to-check-if-an-element-has-any-children-in-javascript/
 
 
