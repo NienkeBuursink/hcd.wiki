@@ -21,3 +21,8 @@ Leg uit wat er moet gebeuren. Gewoon een p als begin onder de H1. Ik weet nu dat
 Als Berend op de letter 'B' klikt, gaat hij naar de eerstvolgende button toe. Kijk naar standaard sneltoetsen zodat je niet knoppen kiest die standaard al ergens anders op staan. 
 
 Berend gebruikt NVDA voor laptop, talkback voor telefoon. Spraakberichten kunnen op elke app. Maar bij voorkeur Signal, of anders whatsapp (ook op laptop). Hij typed meer dan spraakberichten. Hij vind dat er nog geen goede manier is om overal op te reageren, hij probeert dat wel, maar vaak vibe-based, omdat de berichten 20 min kunnen zijn, dan zijn er communicatie fouten. Spraak terugzoeken zou top zijn en mega handig. Met bijvoorbeeld een steekwoord. Er is nog twijfel over het gebruik van AI. Zodat je kan vertrouwen op wat er wordt gestuurd en er geen ruzie ontstaat door het filter en de misinterpretatie van AI.
+
+
+# Test 2
+## Van tevoren
+Voor de tweede test heb ik al wat feedback toegepast, om te kijken of dit de ervaring van Berend beter maakt. Ik heb de opname knop en stop knop dezelfde gemaakt met een toggle. Ik heb de tijden uitgeschreven in plaats van alleen de nummers, de audio controls verminderd, en ik wil gaan testen of een verborgen knop voor meer info misschien een goede optie is voor berend, ik wil gaan vragen welke shortcut daar fijn voor zou zijn.
