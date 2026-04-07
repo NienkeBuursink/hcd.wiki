@@ -29,4 +29,4 @@ Voor de tweede test heb ik al wat feedback toegepast, om te kijken of dit de erv
 
 ## Tijdens de test
 Als je in een chat zit met iemand, misschien een aria label met 'actieve chat met Nienke, neem spraakbericht op'. Als je uit de details tabbed, weer de extra info inklappen. Geluidje bij pagina switch, iets van een 'whoosh'. Grotere teksten!
-Meer info blokken apart. met een pijltje naar rechts voor meer info. Volume slider weghalen. Doe berichten gewoon onderaan de main. Want je kan gewoon naar boven tabben.
+Meer info blokken apart. met een pijltje naar rechts voor meer info. Volume slider weghalen. Doe berichten gewoon onderaan de main. Want je kan gewoon naar boven tabben. Misschien wel iets van een intro tekstje van een chat, waar staat dat je een pijltje naar rechts kan doen om meer info bij de berichten te vinden.
