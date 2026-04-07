@@ -26,3 +26,7 @@ Berend gebruikt NVDA voor laptop, talkback voor telefoon. Spraakberichten kunnen
 # Test 2
 ## Van tevoren
 Voor de tweede test heb ik al wat feedback toegepast, om te kijken of dit de ervaring van Berend beter maakt. Ik heb de opname knop en stop knop dezelfde gemaakt met een toggle. Ik heb de tijden uitgeschreven in plaats van alleen de nummers, de audio controls verminderd, en ik wil gaan testen of een verborgen knop voor meer info misschien een goede optie is voor berend, ik wil gaan vragen welke shortcut daar fijn voor zou zijn.
+
+## Tijdens de test
+Als je in een chat zit met iemand, misschien een aria label met 'actieve chat met Nienke, neem spraakbericht op'. Als je uit de details tabbed, weer de extra info inklappen. Geluidje bij pagina switch, iets van een 'whoosh'. Grotere teksten!
+Meer info blokken apart. met een pijltje naar rechts voor meer info. Volume slider weghalen. Doe berichten gewoon onderaan de main. Want je kan gewoon naar boven tabben.
