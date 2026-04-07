@@ -3,3 +3,10 @@ Vandaag was de kick-off van het vak. Ik heb voor de opdracht Berend als persoon 
 
 # 31-03-26
 Ik heb vandaag een stuk JavaScript geschreven die ervoor zorgt dat een gebruiker een spraakbericht kan opnemen en 'versturen'. Er komt dan een tijd bij te staan van de opname van het bericht, en deze wordt na het versturen bovenaan de main van de site gezet. Ik zet het bericht bovenaan ipv onderaan, omdat ik tijdens het uitproberen van de screenreader erachter kwam hoe onhandig het was om de hele chat geschiedenis opnieuw te horen ipv alleen de meest recente audio. Ik heb de test nog niet gehad, maar ik ga ook aan Berend vragen of hij het er mee eens is. Verder vond ik de screenreader wel nog erg lastig om te gebruiken. Er gebeurt dan zoveel tegelijkertijd en de controls zijn onoverzichtelijk. Ik heb een check-out gedaan met Lynn. 
+
+# Voortgang week 1
+In het voortgangsgesprek heb ik gezien wat mijn klasgenoten voor de andere testpersonen aan het doen zijn, dus daar was ik erg geinteresseerd in. Ik ga voor volgende week de feedback verwerken en toepassen in de website. Ik heb verder vooral dat ik nog veel moet experimenteren en kijken wat werkt voor Berend.
+
+
+# 07-04-26
+Ik heb vandaag de opname knop en stop opname knop samen gevoegd en feedback met geluid toegevoegd. Ook heb ik een meer info knop. Na de test blijkt dat dit beter met een shortcut kan (pijltje naar rechts). Ik moet vooral de tekst groter maken, de rest van de test feedback toepassen, en daarna een begin maken aan de transcriptie toevoegen.
