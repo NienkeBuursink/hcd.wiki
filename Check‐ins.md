@@ -9,4 +9,4 @@ In het voortgangsgesprek heb ik gezien wat mijn klasgenoten voor de andere testp
 
 
 # 07-04-26
-Ik heb vandaag de opname knop en stop opname knop samen gevoegd en feedback met geluid toegevoegd. Ook heb ik een meer info knop. Na de test blijkt dat dit beter met een shortcut kan (pijltje naar rechts). Ik moet vooral de tekst groter maken, de rest van de test feedback toepassen, en daarna een begin maken aan de transcriptie toevoegen.
+Ik heb vandaag de opname knop en stop opname knop samen gevoegd en feedback met geluid toegevoegd. Ook heb ik een meer info knop. Na de test blijkt dat dit beter met een shortcut kan (pijltje naar rechts). Ik moet vooral de tekst groter maken, de rest van de test feedback toepassen, en daarna een begin maken aan de transcriptie toevoegen. Ik heb de check-out met Lynn gedaan. We hebben dezelfde opdracht/persoon, maar toch een hele andere uitwerking, dat was best cool om te zien.
