@@ -1,3 +1,6 @@
+ARIA: aria-expanded attribute - ARIA | MDN. (2025, June 23). https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-expanded
+
+
 DigitalZebra. (n.d.). Remove all child elements of a DOM node in JavaScript. Stack Overflow. https://stackoverflow.com/questions/3955229/remove-all-child-elements-of-a-dom-node-in-javascript
 
 
