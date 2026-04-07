@@ -13,5 +13,8 @@ Element: insertAdjacentElement() method - Web APIs | MDN. (2025, June 23). https
 GeeksforGeeks. (2025, July 12). How to check if an element has any children in JavaScript ? GeeksforGeeks. https://www.geeksforgeeks.org/javascript/how-to-check-if-an-element-has-any-children-in-javascript/
 
 
+P, J. (2019, November 25). Style the audio html tag. Stack Overflow. https://stackoverflow.com/questions/59024693/style-the-audio-html-tag
+
+
 Using the MediaStream Recording API - Web APIs | MDN. (2025, August 12). https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API/Using_the_MediaStream_Recording_API
 
