@@ -10,3 +10,7 @@ In het voortgangsgesprek heb ik gezien wat mijn klasgenoten voor de andere testp
 
 # 07-04-26
 Ik heb vandaag de opname knop en stop opname knop samen gevoegd en feedback met geluid toegevoegd. Ook heb ik een meer info knop. Na de test blijkt dat dit beter met een shortcut kan (pijltje naar rechts). Ik moet vooral de tekst groter maken, de rest van de test feedback toepassen, en daarna een begin maken aan de transcriptie toevoegen. Ik heb de check-out met Lynn gedaan. We hebben dezelfde opdracht/persoon, maar toch een hele andere uitwerking, dat was best cool om te zien.
+
+
+# Voortgang week 2
+Bij de voortgangsgesprekken kwam het er eigenlijk op neer dat ik gewoon verder kon met waar ik mee bezig was. Het was wel een idee om wat kleine functies alvast uit te werken, omdat Berend veel input en feedback kan geven op al deze functies. Dan kan ik daarna daar aan doorwerken. Volgende week ben ik op smashing conference, dus test ik met een ander persoon. Ik ga daar alvast iemand voor zoeken.
