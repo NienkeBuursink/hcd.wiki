@@ -14,3 +14,7 @@ Ik heb vandaag de opname knop en stop opname knop samen gevoegd en feedback met 
 
 # Voortgang week 2
 Bij de voortgangsgesprekken kwam het er eigenlijk op neer dat ik gewoon verder kon met waar ik mee bezig was. Het was wel een idee om wat kleine functies alvast uit te werken, omdat Berend veel input en feedback kan geven op al deze functies. Dan kan ik daarna daar aan doorwerken. Volgende week ben ik op smashing conference, dus test ik met een ander persoon. Ik ga daar alvast iemand voor zoeken. 
+
+
+# 13-04-26
+* Tekst groter
