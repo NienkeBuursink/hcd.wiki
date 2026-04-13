@@ -17,13 +17,4 @@ Bij de voortgangsgesprekken kwam het er eigenlijk op neer dat ik gewoon verder k
 
 
 # 13-04-26
-Ik ben vandaag begonnen met de interface van de site, voornamelijk met contrasten en groottes van teksten. Dan hoeft berend niet constant in te zoomen. Ook zijn er borders om delen heen die bij elkaar horen. Ik heb een lijstje toegevoegd in de footer, zodat je weet hoeveel spraakberichten er nog verstuurd moeten worden. Ook kan je nu per spraakbericht de opname verwijderen, en als er meer dan twee opnames zijn, kan je ze allemaal in een keer verwijderen met een extra knop. De shortcut met het pijltje naar rechts werkte niet op mijn screenreader. Hij was de hele tijd een standaard functie aan het overwriten. daarom heb ik voor nu de shortcut op de letter 'i' staan. Ik ga aan Berend vragen of hij dit fijn vind.
-* Tekst groter
-* kleuren en borders
-* spraakopnames in een lijstje
-* verwijder alleen opname waar het bij staat. Meer dan een opname, voeg delete-all button toe.
-* button met meer info met een shortcut pijltje naar rechts. 
-* intro tekstje op chat pagina (met shortcut)
-* recente chat onderaan
-* volume slider weghalen van audio
-* Transcribe de audio die is opgenomen
+Ik ben vandaag begonnen met de interface van de site, voornamelijk met contrasten en groottes van teksten. Dan hoeft berend niet constant in te zoomen. Ook zijn er borders om delen heen die bij elkaar horen. Ik heb een lijstje toegevoegd in de footer, zodat je weet hoeveel spraakberichten er nog verstuurd moeten worden. Ook kan je nu per spraakbericht de opname verwijderen, en als er meer dan twee opnames zijn, kan je ze allemaal in een keer verwijderen met een extra knop. De shortcut met het pijltje naar rechts werkte niet op mijn screenreader. Hij was de hele tijd een standaard functie aan het overwriten. daarom heb ik voor nu de shortcut op de letter 'i' staan. Ik ga aan Berend vragen of hij dit fijn vindt. Ik heb een intro tekstje op de pagina die dit nog eens uitlegt. De volume slider is na het onderzoek van test 2 ook weggehaald en de chats worden nu weer in de volgorde gestuurd net zoals WhatsApp dat doet: recent is onderaan. Er zit nu ook een transcriptie in de extra info in de chat. 
