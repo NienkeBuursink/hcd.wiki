@@ -1,4 +1,5 @@
 * spraakopnames in een lijstje
+* verwijder alleen opname waar het bij staat
 * button met meer info met een shortcut pijltje naar rechts. 
 * intro tekstje op chat pagina (met shortcut)
 * recente chat onderaan
