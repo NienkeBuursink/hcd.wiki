@@ -13,6 +13,9 @@ Ducc. (n.d.). How to make appendchild method on top of elements. Stack Overflow.
 Element: insertAdjacentElement() method - Web APIs | MDN. (2025, June 23). https://developer.mozilla.org/en-US/docs/Web/API/Element/insertAdjacentElement
 
 
+Element: previousElementSibling property - Web APIs | MDN. (2025, June 3). https://developer.mozilla.org/en-US/docs/Web/API/Element/previousElementSibling
+
+
 GeeksforGeeks. (2025, July 12). How to check if an element has any children in JavaScript ? GeeksforGeeks. https://www.geeksforgeeks.org/javascript/how-to-check-if-an-element-has-any-children-in-javascript/
 
 
