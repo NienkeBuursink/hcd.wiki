@@ -1,6 +1,9 @@
 ARIA: aria-expanded attribute - ARIA | MDN. (2025, June 23). https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-expanded
 
 
+Chris. (2010, March 25). How can I add a keyboard shortcut to an existing JavaScript Function? Stack Overflow. https://stackoverflow.com/questions/2511388/how-can-i-add-a-keyboard-shortcut-to-an-existing-javascript-function
+
+
 DigitalZebra. (n.d.). Remove all child elements of a DOM node in JavaScript. Stack Overflow. https://stackoverflow.com/questions/3955229/remove-all-child-elements-of-a-dom-node-in-javascript
 
 
