@@ -1,4 +1,4 @@
-* GROTERE TEKST
+* spraakopnames in een lijstje
 * button met meer info met een shortcut pijltje naar rechts. 
 * intro tekstje op chat pagina (met shortcut)
 * recente chat onderaan
