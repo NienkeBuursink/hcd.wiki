@@ -21,3 +21,6 @@ Bij de voortgangsgesprekken kwam het er eigenlijk op neer dat ik gewoon verder k
 * kleuren en borders
 * spraakopnames in een lijstje
 * verwijder alleen opname waar het bij staat. Meer dan een opname, voeg delete-all button toe.
+* button met meer info met een shortcut pijltje naar rechts. 
+* intro tekstje op chat pagina (met shortcut)
+* recente chat onderaan
