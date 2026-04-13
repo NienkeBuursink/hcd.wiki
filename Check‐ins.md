@@ -19,3 +19,4 @@ Bij de voortgangsgesprekken kwam het er eigenlijk op neer dat ik gewoon verder k
 # 13-04-26
 * Tekst groter
 * kleuren en borders
+* spraakopnames in een lijstje
