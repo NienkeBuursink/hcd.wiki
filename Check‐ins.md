@@ -24,3 +24,4 @@ Bij de voortgangsgesprekken kwam het er eigenlijk op neer dat ik gewoon verder k
 * button met meer info met een shortcut pijltje naar rechts. 
 * intro tekstje op chat pagina (met shortcut)
 * recente chat onderaan
+* volume slider weghalen van audio
