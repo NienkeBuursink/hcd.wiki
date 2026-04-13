@@ -24,3 +24,6 @@ P, J. (2019, November 25). Style the audio html tag. Stack Overflow. https://sta
 
 Using the MediaStream Recording API - Web APIs | MDN. (2025, August 12). https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API/Using_the_MediaStream_Recording_API
 
+
+Web Speech API - Web APIs | MDN. (2025, September 30). https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API
+
