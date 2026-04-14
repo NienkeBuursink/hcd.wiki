@@ -33,7 +33,9 @@ Meer info blokken apart. met een pijltje naar rechts voor meer info. Volume slid
 
 
 # Test 3
+Letter 'i' als shortcut?
+
+
 
 # Test 4
-## Vragen:
-* Letter 'i' als shortcut?
+
