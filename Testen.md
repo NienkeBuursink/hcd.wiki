@@ -34,8 +34,8 @@ Meer info blokken apart. met een pijltje naar rechts voor meer info. Volume slid
 
 # Test 3
 Letter 'i' als shortcut?
-
-
+Gebruik NVDA om te testen. Voiceover is te anders. Nog steeds extra geluidjes toevoegen: versturen, switchen van pagina, zoeken. Toevoegen wie wat heeft gezegd tijdens het tabben door tekst en audio heen. Dit mag wel kort, omdat je het elke keer moet horen.
+Borders zijn goed, misschien zelfs een tikkel kleiner. De tekst kan nog een tikje groter, maak overweging met hoeveelheid content. Meer headings gebruiken. Per chatbericht een heading. Voor shortcut gebruik Y ipv I. Herkent transcriptie nog niet als paragraaf, dat is wel handig om toe te voegen, zodat je met shortcut p met screenreader erdoorheen kan. Ook een visuele uitklap button toevoegen voor de extra info.
 
 # Test 4
 
