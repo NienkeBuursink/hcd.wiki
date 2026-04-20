@@ -19,16 +19,5 @@ Bij de voortgangsgesprekken kwam het er eigenlijk op neer dat ik gewoon verder k
 # 13-04-26
 Ik ben vandaag begonnen met de interface van de site, voornamelijk met contrasten en groottes van teksten. Dan hoeft berend niet constant in te zoomen. Ook zijn er borders om delen heen die bij elkaar horen. Ik heb een lijstje toegevoegd in de footer, zodat je weet hoeveel spraakberichten er nog verstuurd moeten worden. Ook kan je nu per spraakbericht de opname verwijderen, en als er meer dan twee opnames zijn, kan je ze allemaal in een keer verwijderen met een extra knop. De shortcut met het pijltje naar rechts werkte niet op mijn screenreader. Hij was de hele tijd een standaard functie aan het overwriten. daarom heb ik voor nu de shortcut op de letter 'i' staan. Ik ga aan Berend vragen of hij dit fijn vindt. Ik heb een intro tekstje op de pagina die dit nog eens uitlegt. De volume slider is na het onderzoek van test 2 ook weggehaald en de chats worden nu weer in de volgorde gestuurd net zoals WhatsApp dat doet: recent is onderaan. Er zit nu ook een transcriptie in de extra info in de chat. Ik was vandaag thuis, dus heb geen check-out gedaan. De volgende keer wil ik mij vooral focussen op de zoekbalk, zodat je spraakberichten terug kan vinden in de chat.
 
-20-04-26
-* letter y als shortcut
-* Tekst groter, borders iets kleiner
-* alles een sans-serif
-* Audio in chatgeschiedenis
-* wegtabben klapt info in
-* visuele uitklap button
-* Transcriptie als paragraaf
-* Toevoegen wie wat heeft gezegd tijdens het tabben door tekst en audio heen
-* Zoekbalk om spraakberichten terug te vinden in de chat
-* Per chatbericht een heading
-* Andere geluidjes voor feedback
-* geluidjes extra (versturen, open chat, etc.)
+# 20-04-26
+Ik ben begonnen met de feedback van de test verwerken. Ik heb de shortcut verandert naar de letter y ipv i. De tekst heb ik nog groter gemaakt, de borders een tikkel kleiner en de tekst is nu sans-serif voor de leesbaarheid. De uitklap button is weer zichtbaar. Per chatbericht is er nu een header en de transcriptie staat in een paragraph, zodat je er makkelijk doorheen kan navigeren met de screenreader. Als je uit een chat tabbed, wordt de extra informatie nu ook weer ingeklapt. De chats hebben nu ook een focus state. De zoekbalk werkt nu ook, dus als je iets opzoekt, wat in een audio wordt gezegd, dan komt dat bericht naar voren en verdwijnt de rest. Verder heb ik de bestaande audio aangepast. Ik had de check-out met
