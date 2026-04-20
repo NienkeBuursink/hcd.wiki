@@ -19,6 +19,9 @@ Element: previousElementSibling property - Web APIs | MDN. (2025, June 3). https
 GeeksforGeeks. (2025, July 12). How to check if an element has any children in JavaScript ? GeeksforGeeks. https://www.geeksforgeeks.org/javascript/how-to-check-if-an-element-has-any-children-in-javascript/
 
 
+HTML | MDN. (2026, January 4). https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search
+
+
 P, J. (2019, November 25). Style the audio html tag. Stack Overflow. https://stackoverflow.com/questions/59024693/style-the-audio-html-tag
 
 
@@ -26,7 +29,4 @@ Using the MediaStream Recording API - Web APIs | MDN. (2025, August 12). https:/
 
 
 Web Speech API - Web APIs | MDN. (2025, September 30). https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API
-
-
- - HTML | MDN. (2026, January 4). https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search
 
