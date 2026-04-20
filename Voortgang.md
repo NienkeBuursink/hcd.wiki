@@ -29,3 +29,6 @@ Ik ben vandaag begonnen met de interface van de site, voornamelijk met contraste
 * Transcriptie als paragraaf
 * Toevoegen wie wat heeft gezegd tijdens het tabben door tekst en audio heen
 * Zoekbalk om spraakberichten terug te vinden in de chat
+* Per chatbericht een heading
+* Andere geluidjes voor feedback
+* geluidjes extra (versturen, open chat, etc.)
