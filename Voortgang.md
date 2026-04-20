@@ -24,6 +24,8 @@ Ik ben vandaag begonnen met de interface van de site, voornamelijk met contraste
 * Tekst groter, borders iets kleiner
 * alles een sans-serif
 * Audio in chatgeschiedenis
-* opzoeken werkt
 * wegtabben klapt info in
 * visuele uitklap button
+* Transcriptie als paragraaf
+* Toevoegen wie wat heeft gezegd tijdens het tabben door tekst en audio heen
+* Zoekbalk om spraakberichten terug te vinden in de chat
