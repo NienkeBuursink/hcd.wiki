@@ -27,3 +27,6 @@ Using the MediaStream Recording API - Web APIs | MDN. (2025, August 12). https:/
 
 Web Speech API - Web APIs | MDN. (2025, September 30). https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API
 
+
+ - HTML | MDN. (2026, January 4). https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search
+
