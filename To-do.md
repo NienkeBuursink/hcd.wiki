@@ -4,6 +4,7 @@
 * Audio in chatgeschiedenis
 * Per chatbericht een heading
 * Transcriptie als paragraaf
+* wegtabben klapt info in
 * visuele uitklap button
 * Toevoegen wie wat heeft gezegd tijdens het tabben door tekst en audio heen
 * Zoekbalk om spraakberichten terug te vinden in de chat
