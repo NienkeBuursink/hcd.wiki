@@ -25,3 +25,5 @@ Ik ben vandaag begonnen met de interface van de site, voornamelijk met contraste
 * alles een sans-serif
 * Audio in chatgeschiedenis
 * opzoeken werkt
+* wegtabben klapt info in
+* visuele uitklap button
