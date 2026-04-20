@@ -1,6 +1,7 @@
 * letter y als shortcut
 * Tekst groter, borders iets kleiner
 * alles een sans-serif
+* Audio in chatgeschiedenis
 * Per chatbericht een heading
 * Transcriptie als paragraaf
 * visuele uitklap button
