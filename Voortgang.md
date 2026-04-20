@@ -24,3 +24,4 @@ Ik ben vandaag begonnen met de interface van de site, voornamelijk met contraste
 * Tekst groter, borders iets kleiner
 * alles een sans-serif
 * Audio in chatgeschiedenis
+* opzoeken werkt
