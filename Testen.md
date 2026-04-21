@@ -38,4 +38,4 @@ Borders zijn goed, misschien zelfs een tikkel kleiner. De tekst kan nog een tikj
 
 
 # Test 4
-Vliegerlied minder luid! minder lange geluidjes. MINDER LUID!!! letter y lukt niet. input geluid veel zachter. 
+Vliegerlied minder luid! minder lange geluidjes. MINDER LUID!!! letter y lukt niet. input geluid veel zachter. Hij was heel erg blij met de zoekfunctie dat de andere berichten helemaal verdwijnen.
