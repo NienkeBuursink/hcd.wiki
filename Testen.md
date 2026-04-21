@@ -36,5 +36,6 @@ Meer info blokken apart. met een pijltje naar rechts voor meer info. Volume slid
 Gebruik NVDA om te testen. Voiceover is te anders. Nog steeds extra geluidjes toevoegen: versturen, switchen van pagina, zoeken. Toevoegen wie wat heeft gezegd tijdens het tabben door tekst en audio heen. Dit mag wel kort, omdat je het elke keer moet horen.
 Borders zijn goed, misschien zelfs een tikkel kleiner. De tekst kan nog een tikje groter, maak overweging met hoeveelheid content. Meer headings gebruiken. Per chatbericht een heading, zodat je snel kan tabben erdoorheen met screenreader. Voor shortcut had ik gevraagd of de letter i goed was, maar dit is al een shortcut voor de screenreader, ik kan wel de letter y gebruiken. Herkent transcriptie nog niet als paragraaf, dat is wel handig om toe te voegen, zodat je met shortcut p met screenreader erdoorheen kan. Ook een visuele uitklap button toevoegen voor de extra info. Even kijken of de transcriptie goed over komt bij meerdere spraakopnamens? Op alles een sans-serif lettertype zetten, dan heb je geen gekke g's meer en is het net even wat overzichtelijker.
 
-# Test 4
 
+# Test 4
+Vliegerlied minder luid! minder lange geluidjes. MINDER LUID!!! letter y lukt niet. input geluid veel zachter. 
