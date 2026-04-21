@@ -1,1 +1,2 @@
-Vliegerlied minder luid! minder lange geluidjes. MINDER LUID!!! letter y lukt niet, andere shortcut. input geluid veel zachter.
+Letter y lukt niet, andere shortcut.
+Exclusive design principles
