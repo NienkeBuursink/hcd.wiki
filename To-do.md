@@ -1,1 +1,1 @@
-* Breek die transcriptie in stukken (misschien met een AI?)
+Vliegerlied minder luid! minder lange geluidjes. MINDER LUID!!! letter y lukt niet, andere shortcut. input geluid veel zachter.
