@@ -28,7 +28,12 @@ Ik ben begonnen met de feedback van de test verwerken. Ik heb de shortcut verand
 
 
 # Exclusive Design principles 
+
 ## Study situation
+Ik heb de website met één persoon, Berend, in gedachte gemaakt. De functies die ik heb toegevoegd zijn getweaked naar de voorkeuren van hem en shortcuts die voor hem makkelijk te gebruiken zijn. Alle feedback van de testen heb ik verwerkt, waardoor de ervaring voor Berend specifiek optimaal is.
+
 ## Ignore conventions
+
+
 ## Prioritise identity
 ## Add nonsense.
