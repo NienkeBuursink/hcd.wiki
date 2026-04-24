@@ -25,6 +25,7 @@ Ik ben begonnen met de feedback van de test verwerken. Ik heb de shortcut verand
 
 
 # Voortgang week 4
+Na het voortgangsgesprek van deze week kwam ik er eigenlijk nog achter dat sommige geluiden nog steeds te luid zijn. Dit moet ik echt nog grondig gaan testen met een screenreader. Ook zei Leonie dat het misschien nog handig was om na de zoekresultaten de articles nog in een lijstje te doen, zodat je met de screenreader kan zien hoeveel resultaten er naar boven komen.
 
 
 # Exclusive Design principles 
