@@ -38,4 +38,7 @@ Borders zijn goed, misschien zelfs een tikkel kleiner. De tekst kan nog een tikj
 
 
 # Test 4
-Vliegerlied minder luid! minder lange geluidjes. MINDER LUID!!! letter y lukt niet. input geluid veel zachter. Hij was heel erg blij met de zoekfunctie dat de andere berichten helemaal verdwijnen.
+Tijdens de laatste test heb ik vooral nog kleine beetjes feedback gekregen:
+* De geluiden zijn nog niet goed afgestemd op elkaar qua volume. Ook niet tijdens het gebruiken van de screenreader. Ze moeten allemaal een stuk zachter.
+* Berend was erg enthousiast over de zoekfunctie, waarbij alleen de berichten zichtbaar blijven die met de zoekterm overeenkomen. En alle andere berichten verdwijnen. Hij had het erover dat op whatsapp dit totaal niet accessible is voor blinden, omdat er alleen zo'n gele markering over de zoekterm heen staat in een bericht. Dan ben je alsnog aan het zoeken in de interface naar het juiste bericht.
+* De geluiden zijn soms wel wat lang. Dat vond Berend voor deze opdracht niet erg, aangezien hij het leuk vond om te horen. Maar ik ben me er wel van bewust dat in een echte website, deze geluiden een stuk korter moeten zijn.
