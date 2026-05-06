@@ -34,10 +34,15 @@ Na het voortgangsgesprek van deze week kwam ik er eigenlijk nog achter dat sommi
 # Exclusive Design principles 
 
 ## Study situation
-Ik heb de website met één persoon, Berend, in gedachte gemaakt. De functies die ik heb toegevoegd zijn getweaked naar de voorkeuren van hem en shortcuts die voor hem makkelijk te gebruiken zijn. Alle feedback van de testen heb ik verwerkt, waardoor de ervaring voor Berend specifiek optimaal is.
+Ik heb de website met één persoon, Berend, in gedachte gemaakt. De functies die ik heb toegevoegd zijn getweaked naar de voorkeuren van hem en shortcuts die voor hem makkelijk te gebruiken zijn. Ik heb naar zijn struggles geluisterd en alle feedback van de testen heb ik verwerkt, waardoor de ervaring voor Berend specifiek het beste is.
 
 ## Ignore conventions
-Tijdens het maken van de site heb ik me afgevraagd welke conventies eigenlijk echt voor Berend toegankelijk zijn. Ik heb bijvoorbeeld geprobeerd om de volgorde van de chat om te wisselen, zodat de meest recente chat bovenaan staat. Dit was uiteindelijk toch niet handig, omdat de conventie voor Berend ook de originele ----
+Tijdens het maken van de site heb ik me afgevraagd welke conventies voor Berend écht toegankelijk zijn. Ik heb bijvoorbeeld geprobeerd om de volgorde van de chat om te wisselen, zodat de meest recente chat bovenaan staat. Dit was uiteindelijk toch niet handig, omdat die originele conventie voor Berend, al dan niet visueel, maar ook met de screenreader al gebruikelijk was. Ik vond het wel fijn om dit uit te testen. Ik ben me nu meer bewust van de functie van bestaande conventies.
 
 ## Prioritise identity
-## Add nonsense.
+In de website heb ik verschillende geluiden toegevoegd die te maken hebben met Mario. Ik had zelf veel plezier tijdens het toevoegen van deze geluiden. Het is een stukje van mijn identiteit als designer die, ondanks het gebrek aan visuele identiteit, toch naar boven komt. Berend was ook fan van het concept en vond het erg grappig. Ik had dit ook niet uitgeprobeerd als ik wist dat mijn testpersoon waarschijnlijk niet enthousiast zou worden.
+
+## Add nonsense
+Ook 
+
+Ik heb in de website dingen toegevoegd die niet per se “nodig” waren, zoals de Mario geluiden. Dit was meer iets wat ik zelf leuk vond om te maken, en het begon eigenlijk een beetje als een grap. Uiteindelijk bleek dat dit juist iets toevoegde aan de ervaring, omdat Berend het ook grappig en herkenbaar vond. Dit liet mij zien dat niet alles alleen maar functioneel hoeft te zijn om waarde te hebben. Met de shortcuts heb ik ook veel geëxperimenteerd. Eerst probeerde ik het pijltje naar rechts, maar dat werkte niet omdat het andere functies overschreef. Daarna heb ik verschillende toetsen geprobeerd zoals ‘i’ en later ‘y’. Dit voelde soms een beetje random, maar door dit soort dingen uit te proberen kwam ik erachter wat wel en niet werkt in combinatie met een screenreader.
