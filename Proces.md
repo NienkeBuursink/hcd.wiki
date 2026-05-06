@@ -21,7 +21,7 @@ Ik ben vandaag begonnen met de interface van de site, voornamelijk met contraste
 
 
 # 20-04-26
-Ik ben begonnen met de feedback van de test verwerken. Ik heb de shortcut verandert naar de letter y ipv i. De tekst heb ik nog groter gemaakt, de borders een tikkel kleiner en de tekst is nu sans-serif voor de leesbaarheid. De uitklap button is weer zichtbaar. Per chatbericht is er nu een header en de transcriptie staat in een paragraph, zodat je er makkelijk doorheen kan navigeren met de screenreader. Als je uit een chat tabbed, wordt de extra informatie nu ook weer ingeklapt. De chats hebben nu ook een focus state. De zoekbalk werkt nu ook, dus als je iets opzoekt, wat in een audio wordt gezegd, dan komt dat bericht naar voren en verdwijnt de rest. Verder heb ik de bestaande audio aangepast. Ik had de check-out met
+Ik ben begonnen met de feedback van de test verwerken. Ik heb de shortcut verandert naar de letter y ipv i. De tekst heb ik nog groter gemaakt, de borders een tikkel kleiner en de tekst is nu sans-serif voor de leesbaarheid. De uitklap button is weer zichtbaar. Per chatbericht is er nu een header en de transcriptie staat in een paragraph, zodat je er makkelijk doorheen kan navigeren met de screenreader. Als je uit een chat tabbed, wordt de extra informatie nu ook weer ingeklapt. De chats hebben nu ook een focus state. De zoekbalk werkt nu ook, dus als je iets opzoekt, wat in een audio wordt gezegd, dan komt dat bericht naar voren en verdwijnt de rest. Verder heb ik de bestaande audio aangepast. Ik had de check-out met Alishia.
 
 
 # Voortgang week 4
@@ -29,7 +29,7 @@ Na het voortgangsgesprek van deze week kwam ik er eigenlijk nog achter dat sommi
 
 
 # Eindsprint
-
+Ik heb de volumes van de audios getest met screenreader. Deze zijn nu een stuk zachter en zullen minder afleiden van de functie van de website. Ik heb niet meer de zoekfunctie kunnen aanpassen, waarbij de zoekresultaten in een lijstje komen te staan. Ik zie wel echt het nut hiervan in, en als ik meer tijd had, had ik dit dan ook zeker aangepast. 
 
 # Exclusive Design principles 
 
